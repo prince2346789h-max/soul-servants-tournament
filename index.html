@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b16">
+<title>Soul Servants | #VaalMonate Top 8</title>
+<style>
+:root{--bg:#0b120f;--panel:#131f19;--panel2:#1b2a21;--gold:#e9bd59;--green:#80c99a;--muted:#aab8ad;--white:#f6f7f3;--line:#304237;--red:#e27d70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--white);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.5}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#0b120feF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.04em}.brand span{color:var(--gold)}nav{display:flex;gap:22px;color:var(--muted);font-size:.94rem}nav a:hover{color:var(--gold)}
+.btn{border:0;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer;background:var(--gold);color:#17150e;display:inline-flex;justify-content:center;align-items:center}.btn.secondary{background:transparent;border:1px solid var(--line);color:var(--white)}.btn.danger{background:#512923;color:#ffe1dc}.btn.small{padding:7px 10px;font-size:.82rem}
+.hero{padding:74px 0 62px;background:radial-gradient(ellipse at 80% 10%,#314b37 0,transparent 44%),linear-gradient(135deg,#111d16,#0b120f 70%);border-bottom:1px solid var(--line)}
+.eyebrow{color:var(--gold);font-weight:900;letter-spacing:.16em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,7vw,5.4rem);line-height:.98;letter-spacing:-.055em;max-width:850px;margin:18px 0}.hero h1 em{font-style:normal;color:var(--gold)}.hero p{max-width:650px;color:#c1cec4;font-size:1.08rem}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:42px;max-width:700px}.stat{background:#ffffff0a;border:1px solid #ffffff1b;padding:15px;border-radius:14px}.stat strong{display:block;color:var(--gold);font-size:1.3rem}.stat span{font-size:.83rem;color:var(--muted)}
+section{padding:58px 0}.section-head{margin-bottom:24px}.section-head h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.card,.form-card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.card .num{color:var(--gold);font-size:1.4rem;font-weight:900}.card h3{margin:8px 0}.card p{margin:0;color:var(--muted);font-size:.94rem}
+.register-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:18px;align-items:start}.form-card h3{margin-top:0}.field{margin:13px 0}.field label{display:block;font-size:.88rem;color:#d9e2da;margin-bottom:6px;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:12px 13px;border-radius:9px;border:1px solid #3a5042;background:#0c1510;color:var(--white);font:inherit;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}.field small{color:var(--muted);display:block;margin-top:5px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.note{border-left:3px solid var(--gold);background:#e9bd5910;padding:13px 15px;border-radius:0 9px 9px 0;color:#d8dfd7;font-size:.9rem}.check{display:flex;gap:9px;align-items:flex-start;color:var(--muted);font-size:.88rem}.check input{margin-top:5px}.hidden{display:none!important}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem}.footer-row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.admin{background:#0d1711;border-top:1px solid var(--line)}.admin-top{display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}.admin-controls{display:flex;gap:9px;flex-wrap:wrap}.table-wrap{overflow:auto;border:1px solid var(--line);border-radius:12px;margin-top:18px}table{width:100%;border-collapse:collapse;min-width:720px;background:var(--panel)}th,td{text-align:left;padding:12px;border-bottom:1px solid var(--line);font-size:.88rem}th{color:var(--gold);background:var(--panel2)}td{color:#dce5dd}.pill{display:inline-block;border-radius:99px;padding:4px 9px;font-size:.75rem;font-weight:800;background:#493d1e;color:#f3d88f}.pill.paid{background:#193e2a;color:#9fe0b4}.empty{text-align:center;color:var(--muted);padding:28px}.login{max-width:400px}.toast{position:fixed;bottom:18px;left:50%;transform:translateX(-50%);background:#e9bd59;color:#17150e;padding:12px 18px;border-radius:10px;font-weight:800;box-shadow:0 10px 30px #0008;z-index:10}
+@media(max-width:760px){nav{gap:12px;font-size:.82rem}.nav{height:auto;min-height:66px;flex-wrap:wrap;padding:12px 0}.cards,.register-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}.two{grid-template-columns:1fr}.hero{padding:54px 0}.hide-mobile{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="brand" href="#">SOUL <span>SERVANTS</span></a><nav><a href="#about">Tournament</a><a href="#register">Register</a><a href="#admin">Admin</a></nav><a class="btn small" href="#register">Register a team</a></div></header>
+<main>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Proudly bringing the Vaal together</div>
+<h1>SOUL SERVANTS<br><em>#VAALMONATE</em><br>TOURNAMENT TOP 8</h1>
+<p>Eight teams. One trophy. A day of competitive 11-a-side football on 30 January 2026. Get your team ready and submit your registration below.</p>
+<div class="hero-actions"><a class="btn" href="#register">Register your team →</a><a class="btn secondary" href="#about">Tournament details</a></div>
+<div class="stats"><div class="stat"><strong>TOP 8</strong><span>Team spots available</span></div><div class="stat"><strong>11-a-side</strong><span>Match format</span></div><div class="stat"><strong>30 JAN 2026</strong><span>Tournament date</span></div></div>
+</div></section>
+<section id="about"><div class="wrap"><div class="section-head"><div class="eyebrow">The competition</div><h2>Make your mark on the pitch.</h2><p>Everything teams need to know before registering.</p></div>
+<div class="cards">
+<div class="card"><div class="num">01</div><h3>Top 8 format</h3><p>The tournament is planned for eight registered teams. Places are subject to organiser confirmation.</p></div>
+<div class="card"><div class="num">02</div><h3>11-a-side football</h3><p>Teams compete in a full-sided football format. Bring your squad and arrive ready to play.</p></div>
+<div class="card"><div class="num">03</div><h3>Paid registration</h3><p>The affiliation fee is R350 per team and is payable when the team registers.</p></div>
+</div></div></section>
+<section id="register"><div class="wrap"><div class="section-head"><div class="eyebrow">Team entry</div><h2>Register your team</h2><p>Complete the form. Submit your team details and pay the R350 affiliation fee when registering. The organiser will contact the adult team representative to confirm the entry.</p></div>
+<div class="register-grid"><div class="form-card"><form id="regForm">
+<div class="two"><div class="field"><label for="team">Team name *</label><input id="team" required maxlength="60" placeholder="e.g. Vaal United"></div><div class="field"><label for="area">Team's area / town *</label><input id="area" required maxlength="60" placeholder="e.g. Sebokeng"></div></div>
+<div class="field"><label for="manager">Adult team manager / coach *</label><input id="manager" required maxlength="80" placeholder="Full name of adult representative"></div>
+<div class="two"><div class="field"><label for="phone">Manager contact number *</label><input id="phone" required type="tel" maxlength="25" placeholder="Contact number"></div><div class="field"><label for="email">Email (optional)</label><input id="email" type="email" maxlength="100" placeholder="name@example.com"></div></div>
+<div class="field"><label for="players">Squad size</label><select id="players"><option>11–15 players</option><option selected>16–18 players</option><option>19–23 players</option></select></div>
+<div class="field"><label for="message">Additional message (optional)</label><textarea id="message" rows="3" maxlength="500" placeholder="Any questions for the organiser?"></textarea></div>
+<label class="check"><input id="agree" type="checkbox" required><span>I confirm that I am an adult team representative and that the details above may be used by the tournament organiser to manage this registration.</span></label>
+<p style="margin-top:17px"><button class="btn" type="submit" style="width:100%">Submit team registration</button></p>
+<p class="field"><small>* Required fields. Do not enter players' ID numbers, dates of birth, or other sensitive personal information here.</small></p>
+</form></div>
+<aside class="form-card"><h3>Registration information</h3><div class="note">The affiliation fee is R350 per team and is payable at registration. Your entry is confirmed once the organiser verifies the payment.</div>
+<div class="field"><label>Tournament</label><div> Soul Servants #VaalMonate Tournament Top 8</div></div>
+<div class="field"><label>Format</label><div>11-a-side • Open age</div></div>
+<div class="field"><label>Registration fee</label><div>R350 per team — payable upon registration</div></div>
+<div class="field"><label>Payment details</label><div style="color:var(--muted)">Contact the tournament organiser for the approved payment method and proof-of-payment instructions. Do not send money to unofficial accounts.</div></div>
+<div class="note">Tournament date: 30 January 2026. Venue: to be announced. Please keep your contact number available so the organiser can follow up about your team's place.</div>
+</aside></div></div></section>
+<section class="admin" id="admin"><div class="wrap"><div class="admin-top"><div class="section-head" style="margin:0"><div class="eyebrow">Organiser area</div><h2>Admin dashboard</h2><p>View entries saved on this device and update payment status.</p></div></div>
+<div id="loginBox" class="form-card login" style="margin-top:22px"><h3>Admin sign in</h3><div class="field"><label for="pin">Demo admin PIN</label><input id="pin" type="password" inputmode="numeric" placeholder="Enter PIN"></div><button class="btn" id="loginBtn">Open dashboard</button><p><small style="color:var(--muted)">Demo PIN: 2026. Change this before any public launch. This demo sign-in is not secure.</small></p></div>
+<div id="dashboard" class="hidden">
+<div class="admin-controls" style="margin-top:20px"><button class="btn secondary small" id="exportBtn">Export CSV</button><button class="btn secondary small" id="logoutBtn">Sign out</button><button class="btn danger small" id="clearBtn">Clear demo entries</button></div>
+<div class="stats" style="margin-top:18px"><div class="stat"><strong id="total">0</strong><span>Registrations</span></div><div class="stat"><strong id="pending">0</strong><span>Awaiting payment confirmation</span></div><div class="stat"><strong id="paid">0</strong><span>Marked paid</span></div></div>
+<div class="table-wrap"><table><thead><tr><th>Team</th><th>Area</th><th>Adult representative</th><th>Contact</th><th>Squad</th><th>Payment</th><th>Action</th></tr></thead><tbody id="entries"></tbody></table><div id="empty" class="empty">No registrations have been submitted on this device yet.</div></div>
+</div></div></section>
+</main>
+<footer><div class="wrap footer-row"><span>© 2026 Soul Servants #VaalMonate Tournament Top 8</span><span>Play with passion. Respect the game.</span></div></footer>
+<div id="toast" class="toast hidden" role="status"></div>
+<script>
+const KEY='soulServantsTop8Entries';
+const read=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch{return []}};
+const save=x=>localStorage.setItem(KEY,JSON.stringify(x));
+const $=id=>document.getElementById(id);
+function notify(msg){$('toast').textContent=msg;$('toast').classList.remove('hidden');setTimeout(()=>$('toast').classList.add('hidden'),3000)}
+$('regForm').addEventListener('submit',e=>{
+ e.preventDefault(); if(!$('agree').checked)return;
+ const data={id:Date.now(),team:$('team').value.trim(),area:$('area').value.trim(),manager:$('manager').value.trim(),phone:$('phone').value.trim(),email:$('email').value.trim(),players:$('players').value,message:$('message').value.trim(),payment:'Pending',submitted:new Date().toLocaleString()};
+ const list=read();list.push(data);save(list);$('regForm').reset();notify('Registration saved on this device. R350 is payable at registration; contact the organiser for the approved payment method and confirmation.');
+});
+function render(){
+ const list=read();$('total').textContent=list.length;$('pending').textContent=list.filter(x=>x.payment!=='Paid').length;$('paid').textContent=list.filter(x=>x.payment==='Paid').length;
+ $('entries').innerHTML='';$('empty').classList.toggle('hidden',list.length>0);
+ list.slice().reverse().forEach(x=>{
+  const tr=document.createElement('tr');
+  const vals=[x.team,x.area,x.manager,x.phone,x.players];
+  vals.forEach(v=>{const td=document.createElement('td');td.textContent=v||'—';tr.appendChild(td)});
+  const status=document.createElement('td');const span=document.createElement('span');span.className='pill '+(x.payment==='Paid'?'paid':'');span.textContent=x.payment;status.appendChild(span);tr.appendChild(status);
+  const action=document.createElement('td');const b=document.createElement('button');b.className='btn small secondary';b.textContent=x.payment==='Paid'?'Mark pending':'Mark paid';b.onclick=()=>{const a=read();const item=a.find(y=>y.id===x.id);if(item){item.payment=item.payment==='Paid'?'Pending':'Paid';save(a);render()}};action.appendChild(b);tr.appendChild(action);$('entries').appendChild(tr);
+ });
+}
+$('loginBtn').onclick=()=>{if($('pin').value==='2026'){$('loginBox').classList.add('hidden');$('dashboard').classList.remove('hidden');render()}else notify('Incorrect demo PIN')};
+$('logoutBtn').onclick=()=>{$('dashboard').classList.add('hidden');$('loginBox').classList.remove('hidden');$('pin').value=''};
+$('exportBtn').onclick=()=>{const rows=read();if(!rows.length){notify('There are no entries to export');return}const cols=['team','area','manager','phone','email','players','payment','submitted','message'];const csv=[cols.join(','),...rows.map(r=>cols.map(k=>'"'+String(r[k]||'').replaceAll('"','""')+'"').join(','))].join('\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download='soul-servants-registrations.csv';a.click();URL.revokeObjectURL(a.href)};
+$('clearBtn').onclick=()=>{if(confirm('Delete all demo registrations stored in this browser?')){save([]);render();notify('Demo entries cleared')}};
+</script>
+</body></html>
